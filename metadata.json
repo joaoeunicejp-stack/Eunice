@@ -1,0 +1,5 @@
+{
+  "name": "NeuroProntuário Inteligente",
+  "description": "Prontuário eletrônico completo com lógica condicional para escalas e geração de impressão clínica via IA.",
+  "requestFramePermissions": []
+}
